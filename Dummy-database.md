@@ -1,26 +1,29 @@
-
+`
 CREATE TABLE items (
     name VARCHAR(255),
     description VARCHAR(255),
     status INT,
    	type INT
-);
+);`
 
+`
 CREATE TABLE item_status (
     status_type INT,
     status_name VARCHAR(255)
-);
+);`
 
+`
 CREATE TABLE item_type (
     type INT,
     name VARCHAR(255)
-);
+);`
 
-INSERT INTO item_status VALUES (1,'Active'), (2,'Inactive');
-INSERT INTO item_type VALUES (1,"Foam"),(2,"Adhesive"),(3,"Film"),(4,"Rubber Sheet"),(5,"Genderfluid");
+`INSERT INTO item_status VALUES (1,'Active'), (2,'Inactive');`
+
+`INSERT INTO item_type VALUES (1,"Foam"),(2,"Adhesive"),(3,"Film"),(4,"Rubber Sheet"),(5,"Genderfluid");`
 
 
-INSERT into items(name,type,description,status)
+`INSERT into items(name,type,description,status)
 VALUES ("Zafgen, Inc.",1,"KT1Fmv3tHDirFL2rv7ULmWuXsiGWaQK5PVoT",2),
 ("Grupo Aeroportuario Del Pacifico, S.A. de C.V.",2,"KT1PrcZ4wG5G4XLsLR5tAmMgk1n1LJ7Qm5py",1),
 ("Blackrock MuniYield Quality Fund, Inc.",3,"KT1DGpFjMHgeHXa5oGGdtj132rWTZBeYocsg",2),
@@ -120,4 +123,4 @@ VALUES ("Zafgen, Inc.",1,"KT1Fmv3tHDirFL2rv7ULmWuXsiGWaQK5PVoT",2),
 ("The Hanover Insurance Group, Inc.",1,"KT1AEsBUBisDncmJMGHWFPASTarycZJ9tATj",2),
 ("Stellus Capital Investment Corporation",2,"KT1JEgreH4NGsVJumvy52QhAyMUy6tQnZQFo",2),
 ("National Grid Transco, PLC",2,"KT1W9G5r79a8GvU5dNJjm9qLWKyHMAyn6V7b",1),
-("AmTrust Financial Services, Inc.",3,"KT1JXBprmZuUhPzXCfc4xSvhKQBjxZtQLY5x",2);
+("AmTrust Financial Services, Inc.",3,"KT1JXBprmZuUhPzXCfc4xSvhKQBjxZtQLY5x",2);`
